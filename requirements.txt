@@ -4,3 +4,4 @@ uvicorn[standard]
 langgraph
 langchain-openai
 python-dotenv
+gradio
