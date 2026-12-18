@@ -38,6 +38,7 @@ Client (Postman / Frontend)
 
 ## Features
 
+<<<<<<< HEAD
 - **LangGraph:** Build and execute an AI workflow using StateGraph.
 - **FastAPI:** Expose the AI workflow through REST endpoints.
 - **Asynchronous execution:** Use `async/await` and `ainvoke()` for non-blocking LLM calls.
@@ -46,6 +47,17 @@ Client (Postman / Frontend)
 - **Health check:** Monitor API availability.
 - **Streaming:** Stream LLM-generated content progressively.
 - **Conversation persistence:** Explore LangGraph checkpointing with InMemorySaver.
+=======
+- **LangGraph:** Build and execute stateful AI workflows using StateGraph.
+- **FastAPI:** Expose the AI workflow through REST endpoints.
+- **Gradio:** Provide an interactive chatbot interface.
+- **Asynchronous execution:** Use `async/await` and `ainvoke()` for non-blocking LLM calls.
+- **Pydantic validation:** Validate API requests and responses.
+- **API key authentication:** Protect API endpoints using an HTTP header.
+- **Health check:** Monitor API availability.
+- **Streaming:** Support progressive generation of LLM responses through the API.
+- **Conversation memory:** Maintain conversational context using LangGraph checkpointing and `InMemorySaver`.
+>>>>>>> 661a9dcc442043d7916f3972faa1fff405c77a4b
 
 ## Tech Stack
 
@@ -55,6 +67,10 @@ Client (Postman / Frontend)
 | LangGraph | AI workflow orchestration |
 | LangChain OpenAI | LLM integration |
 | FastAPI | REST API development |
+<<<<<<< HEAD
+=======
+| Gradio | Interactive chatbot interface |
+>>>>>>> 661a9dcc442043d7916f3972faa1fff405c77a4b
 | Pydantic | Data validation |
 | Uvicorn | ASGI server |
 | Postman | API testing |
@@ -65,8 +81,14 @@ Client (Postman / Frontend)
 ```text
 langgraph-fastapi-deployment/
 │
+<<<<<<< HEAD
 ├── main.py
 ├── graph.py
+=======
+├── main.py              # FastAPI application
+├── graph.py             # LangGraph workflow
+├── gradio_app.py        # Gradio chatbot interface
+>>>>>>> 661a9dcc442043d7916f3972faa1fff405c77a4b
 ├── requirements.txt
 ├── .env.example
 ├── .gitignore
@@ -121,7 +143,17 @@ MODEL_NAME=gpt-4o-mini
 
 Never commit your `.env` file or expose your API keys.
 
+<<<<<<< HEAD
 ### 5. Run the application
+=======
+## Running the Applications
+
+This project provides two ways to launch the chatbot.
+
+### Option 1: FastAPI REST API
+
+Start the API server:
+>>>>>>> 661a9dcc442043d7916f3972faa1fff405c77a4b
 
 ```bash
 uvicorn main:api --reload
@@ -129,9 +161,34 @@ uvicorn main:api --reload
 
 The API will be available at:
 
+<<<<<<< HEAD
 http://127.0.0.1:8000
 
 ## API Endpoints
+=======
+`http://127.0.0.1:8000`
+
+**API Documentation**
+
+- Swagger UI: `http://127.0.0.1:8000/docs`
+- OpenAPI Schema: `http://127.0.0.1:8000/openapi.json`
+
+### Option 2: Gradio Chatbot Interface
+
+Start the Gradio application:
+
+```bash
+python gradio_app.py
+```
+
+Open the interface at:
+
+`http://127.0.0.1:7860`
+
+The Gradio interface allows users to interact with the LangGraph chatbot through a conversational web interface.
+
+## FastAPI Endpoints
+>>>>>>> 661a9dcc442043d7916f3972faa1fff405c77a4b
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -141,16 +198,26 @@ http://127.0.0.1:8000
 
 ### Example Request
 
+<<<<<<< HEAD
 **POST** `/v1/chat`
 
 Headers:
+=======
+`POST /v1/chat`
+
+**Headers:**
+>>>>>>> 661a9dcc442043d7916f3972faa1fff405c77a4b
 
 ```http
 Content-Type: application/json
 X-API-Key: your_secret_api_key
 ```
 
+<<<<<<< HEAD
 Request body:
+=======
+**Request body:**
+>>>>>>> 661a9dcc442043d7916f3972faa1fff405c77a4b
 
 ```json
 {
@@ -158,7 +225,11 @@ Request body:
 }
 ```
 
+<<<<<<< HEAD
 Example response:
+=======
+**Example response:**
+>>>>>>> 661a9dcc442043d7916f3972faa1fff405c77a4b
 
 ```json
 {
@@ -166,6 +237,7 @@ Example response:
 }
 ```
 
+<<<<<<< HEAD
 ## API Documentation
 
 FastAPI automatically generates interactive API documentation.
@@ -173,6 +245,8 @@ FastAPI automatically generates interactive API documentation.
 - Swagger UI: http://127.0.0.1:8000/docs
 - OpenAPI Schema: http://127.0.0.1:8000/openapi.json
 
+=======
+>>>>>>> 661a9dcc442043d7916f3972faa1fff405c77a4b
 ## Testing with Postman
 
 1. Start the FastAPI server.
@@ -188,6 +262,10 @@ This project explores important concepts in AI Engineering and LLMOps:
 - Building stateful workflows with LangGraph.
 - Integrating LLMs into backend applications.
 - Designing asynchronous REST APIs.
+<<<<<<< HEAD
+=======
+- Developing interactive AI interfaces with Gradio.
+>>>>>>> 661a9dcc442043d7916f3972faa1fff405c77a4b
 - Implementing API authentication.
 - Validating structured inputs and outputs.
 - Streaming LLM responses.
